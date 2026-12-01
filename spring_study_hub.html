@@ -1,0 +1,875 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Spring Study Hub · Films, Feelings &amp; Home Remedies</title>
+<script type="text/javascript" src="https://gc.kis.v2.scr.kaspersky-labs.com/FD126C42-EBFA-4E12-B309-BB3FDD723AC1/main.js?attr=ymQCUcl8mOmS9S-WRCou4e-Z4ST0yRzS7d-0PTXIoLLHADtz1-NOwNfxmLd80ZHXhrN0e4q0YUeHUfi6uPGF2vWxeO1FXgPZ5TGo20OC0L0G-CuSprUFQaKkDp-UpElU9PMnIb-dGrdvBD1IZc039A" charset="UTF-8"></script><style>
+*{box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+body{min-height:100vh;background:
+  radial-gradient(880px 460px at 92% -12%, rgba(195,236,218,.32), transparent 62%),
+  radial-gradient(820px 460px at -10% 112%, rgba(144,96,136,.16), transparent 62%),
+  radial-gradient(600px 320px at 50% 50%, rgba(114,155,161,.12), transparent 70%),
+  #f4f8f6;
+  color:#3c5663;font-family:ui-sans-serif,system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;
+  padding:28px 18px 44px;-webkit-font-smoothing:antialiased}
+.app{max-width:800px;margin:0 auto}
+header{display:flex;justify-content:space-between;align-items:flex-end;gap:1rem;margin-bottom:1rem}
+.kicker{color:#3e8467;font-size:.7rem;letter-spacing:.2em;font-weight:700;margin-bottom:.4rem;text-transform:uppercase}
+h1{font-size:clamp(1.3rem,4vw,1.85rem);font-weight:700;letter-spacing:-.01em}
+h1 .arrow{color:#a96e71}
+.badge{background:#ffffff;border:1px solid #dfe8e3;color:#5f7a86;border-radius:999px;padding:.42rem .95rem;font-size:.76rem;white-space:nowrap;box-shadow:0 2px 10px rgba(60,86,99,.08)}
+.tabs{display:flex;gap:.55rem;margin-bottom:1.15rem;flex-wrap:wrap}
+.tab{background:#ffffff;border:1.5px solid #ccdad3;color:#3c5663;border-radius:999px;padding:.55rem 1.2rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;font-family:inherit}
+.tab:hover{border-color:#c3ecda;background:#e9f8f0}
+.tab.active{background:#3e8467;border-color:#3e8467;color:#fff;box-shadow:0 4px 14px rgba(62,132,103,.28)}
+.toolbar{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:.9rem}
+select{background:#ffffff;color:#3c5663;border:1.5px solid #ccdad3;border-radius:999px;padding:.55rem .9rem;font-size:.85rem;cursor:pointer;font-family:inherit}
+.btn{background:#ffffff;border:1.5px solid #ccdad3;color:#3c5663;border-radius:999px;padding:.58rem 1.25rem;font-size:.88rem;font-weight:600;cursor:pointer;transition:all .18s;font-family:inherit}
+.btn:hover{border-color:#c3ecda;background:#e9f8f0;color:#3e8467}
+.btn:active{transform:translateY(1px)}
+.btn:disabled{opacity:.45;cursor:default}
+.btn:disabled:hover{border-color:#ccdad3;background:#ffffff;color:#3c5663}
+.btn.primary{background:#3e8467;border-color:#3e8467;color:#fff}
+.btn.primary:hover{background:#c3ecda;border-color:#c3ecda;color:#fff}
+.btn.blush{background:#a96e71;border-color:#a96e71;color:#fff}
+.btn.blush:hover{background:#deb6b7;border-color:#deb6b7;color:#fff}
+.btn.lav{background:#7b4f74;border-color:#7b4f74;color:#fff}
+.btn.lav:hover{background:#906088;border-color:#906088;color:#fff}
+.btn:focus-visible,.opt:focus-visible,select:focus-visible,.card:focus-visible,.tab:focus-visible,.chipbtn:focus-visible,.gap:focus-visible,input:focus-visible{outline:2px solid #7b4f74;outline-offset:2px}
+.lenbtn.active{border-color:#3e8467;color:#3e8467;background:#e9f8f0}
+.progress{height:6px;background:#eef4f1;border:1px solid #dfe8e3;border-radius:999px;overflow:hidden;margin-bottom:1.35rem}
+.progress>div{height:100%;width:0;background:linear-gradient(90deg,#c3ecda,#3e8467);border-radius:999px;transition:width .35s ease}
+.counter{text-align:center;color:#5f7a86;font-size:.84rem;margin-bottom:.8rem}
+.panel{background:#ffffff;border:1px solid #dfe8e3;border-radius:22px;padding:2rem 1.7rem;text-align:center;box-shadow:0 18px 44px rgba(60,86,99,.10)}
+.panel h2{font-size:1.3rem;margin-bottom:.6rem}
+.panel p{color:#5f7a86;margin-bottom:1.1rem;line-height:1.6}
+.panel .row{display:flex;justify-content:center;gap:.65rem;flex-wrap:wrap}
+.feedback{text-align:center;min-height:1.4rem;margin:.9rem 0 .4rem;font-weight:700;font-size:.92rem}
+.feedback.good{color:#3e8467}
+.feedback.bad{color:#a55e62}
+footer{margin-top:2rem;text-align:center;color:#8aa2ac;font-size:.74rem;line-height:1.6}
+.chip{font-size:.65rem;letter-spacing:.1em;font-weight:700;border:1.5px solid;border-radius:999px;padding:.28rem .68rem;text-transform:uppercase;background:#ffffff}
+@media (max-width:560px){header{flex-direction:column;align-items:flex-start}.panel{padding:1.6rem 1.15rem}}
+
+.scene{perspective:1500px}
+.card{position:relative;height:360px;transform-style:preserve-3d;transition:transform .55s cubic-bezier(.25,.8,.25,1);cursor:pointer}
+.card.flipped{transform:rotateY(180deg)}
+.face{position:absolute;inset:0;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:24px;border:1px solid #dfe8e3;background:linear-gradient(158deg,#ffffff,#eef4f1);box-shadow:0 20px 46px rgba(60,86,99,.13);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:2.9rem 2rem 3rem;text-align:center}
+.face.back{transform:rotateY(180deg);background:linear-gradient(158deg,#f1e7ef,#e9f8f0);border-color:#906088}
+.chiprow{position:absolute;top:1.1rem;left:1.1rem;right:1.1rem;display:flex;justify-content:space-between;gap:.5rem}
+.phrase{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.25rem,3.3vw,1.85rem);line-height:1.45;max-width:100%}
+.phrase.long{font-size:clamp(1.02rem,2.5vw,1.35rem)}
+.phrase.verylong{font-size:clamp(.9rem,2.1vw,1.12rem)}
+.hint{position:absolute;bottom:1rem;left:0;right:0;color:#8aa2ac;font-size:.74rem}
+.controls{display:flex;justify-content:center;gap:.65rem;margin-top:1.25rem;flex-wrap:wrap}
+.qmeta{display:flex;justify-content:space-between;color:#5f7a86;font-size:.84rem;margin-bottom:.7rem}
+.qcard{background:#ffffff;border:1px solid #dfe8e3;border-radius:20px;padding:1.5rem 1.4rem;margin-bottom:1rem;text-align:center;box-shadow:0 10px 28px rgba(60,86,99,.09)}
+.qtext{font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.05rem,2.7vw,1.45rem);line-height:1.45;margin-top:.8rem}
+.qprompt{color:#5f7a86;font-size:.79rem;margin-bottom:.9rem;text-align:center}
+.options{display:grid;gap:.55rem}
+.opt{display:flex;align-items:center;gap:.85rem;width:100%;text-align:left;background:#ffffff;border:1.5px solid #dfe8e3;border-radius:14px;padding:.85rem 1rem;color:#3c5663;font-size:.94rem;cursor:pointer;transition:all .16s;line-height:1.4;font-family:inherit}
+.opt:hover:not(:disabled){border-color:#c3ecda;background:#e9f8f0}
+.opt .key{flex:none;width:26px;height:26px;border-radius:8px;background:#eef4f1;display:grid;place-items:center;font-weight:700;color:#5f7a86;font-size:.8rem}
+.opt.correct{border-color:#3e8467;background:#e9f8f0}
+.opt.correct .key{background:#3e8467;color:#fff}
+.opt.wrong{border-color:#a55e62;background:#f7e9ea}
+.opt.wrong .key{background:#a55e62;color:#fff}
+.opt:disabled{cursor:default}
+.quiznav{text-align:center}
+.ringwrap{position:relative;width:148px;height:148px;margin:0 auto 1rem}
+.ring{width:148px;height:148px}
+.ring circle{fill:none;stroke-width:10}
+.ring .bg{stroke:#eef4f1}
+.ring .fg{stroke:#3e8467;stroke-linecap:round;stroke-dasharray:100;stroke-dashoffset:100;transition:stroke-dashoffset 1s ease}
+.ringlabel{position:absolute;inset:0;display:grid;place-items:center;font-size:1.65rem;font-weight:800;color:#3e8467}
+.misswrap{margin-top:1.4rem;text-align:left}
+.misswrap h3{font-size:.92rem;color:#5f7a86;margin-bottom:.7rem;text-align:center}
+.miss{background:#eef4f1;border:1px solid #dfe8e3;border-radius:12px;padding:.75rem .95rem;margin-bottom:.5rem}
+.miss .q{font-weight:600;font-size:.9rem}
+.miss .a{color:#3e8467;font-size:.88rem;margin-top:.2rem}
+.miss .w{color:#a55e62;font-size:.77rem;margin-top:.2rem}
+@media (max-width:560px){.card{height:330px}.face{padding:2.7rem 1.2rem 2.9rem}}
+
+.dndhead{margin-bottom:1rem;text-align:left}
+.dndhead h2{font-size:1.15rem;margin-bottom:.5rem}
+.dndhead p{font-size:.86rem;margin-bottom:0}
+.bankwrap{background:#ffffff;border:2px dashed #c3ecda;border-radius:18px;padding:1rem 1.1rem;margin-bottom:1.1rem}
+.banklabel{font-size:.66rem;letter-spacing:.18em;font-weight:700;color:#3e8467;margin-bottom:.65rem}
+.bank{display:flex;flex-wrap:wrap;gap:.5rem;min-height:2.2rem}
+.bankempty{color:#8aa2ac;font-size:.84rem;font-style:italic}
+.chipbtn{display:inline-flex;align-items:center;background:#ffffff;border:1.5px solid #c3ecda;color:#3e8467;border-radius:999px;padding:.45rem .95rem;font-size:.86rem;font-weight:600;cursor:grab;transition:all .16s;box-shadow:0 2px 7px rgba(62,132,103,.16);font-family:inherit;line-height:1.3;text-align:left}
+.chipbtn:hover{background:#e9f8f0}
+.chipbtn.selected{background:#3e8467;border-color:#3e8467;color:#fff}
+.chipbtn.dragging{opacity:.4}
+.dndtext{background:#ffffff;border:1px solid #dfe8e3;border-radius:18px;padding:1.5rem;box-shadow:0 10px 28px rgba(60,86,99,.09);font-family:Georgia,"Times New Roman",serif;font-size:1rem;line-height:2.1}
+.dndtext p{margin-bottom:.9rem}
+.dndtext p:last-child{margin-bottom:0}
+.gap{display:inline-block;min-width:105px;max-width:100%;padding:.1rem .55rem;margin:0 .12rem;border:2px dashed #729ba1;border-radius:10px;background:#e8f2f3;color:#4a7880;font-style:italic;font-size:.88em;cursor:pointer;vertical-align:baseline;transition:all .16s;line-height:1.55}
+.gap:hover{border-color:#a96e71}
+.gap.filled{border-style:solid;border-color:#3e8467;background:#e9f8f0;color:#3e8467;font-style:normal;font-weight:700}
+.gap.over{border-color:#7b4f74;background:#f1e7ef}
+.gap.good{border-color:#3e8467;background:#e9f8f0;color:#3e8467}
+.gap.bad{border-color:#a55e62;background:#f7e9ea;color:#a55e62}
+.dndbar{display:flex;align-items:center;justify-content:center;gap:.75rem;flex-wrap:wrap;margin-top:1.1rem}
+.status{color:#5f7a86;font-size:.84rem;font-weight:600}
+@media (max-width:560px){.dndtext{padding:1.1rem 1rem;font-size:.95rem;line-height:2}}
+
+.sorthead{text-align:left;margin-bottom:1rem}
+.sorthead h2{font-size:1.15rem;margin-bottom:.5rem}
+.sorthead p{font-size:.86rem;margin-bottom:0}
+.pool{background:#ffffff;border:2px dashed #906088;border-radius:18px;padding:1rem 1.1rem;margin-bottom:1.1rem;display:flex;flex-wrap:wrap;gap:.5rem;min-height:2.4rem}
+.pool .chipbtn{border-color:#906088;color:#7b4f74;box-shadow:0 2px 7px rgba(123,79,116,.16)}
+.pool .chipbtn:hover{background:#f1e7ef}
+.pool .chipbtn.selected{background:#7b4f74;border-color:#7b4f74;color:#fff}
+.buckets{display:grid;grid-template-columns:repeat(3,1fr);gap:.7rem}
+.bucket{background:#ffffff;border:2px solid #dfe8e3;border-radius:18px;padding:.9rem .8rem;min-height:190px;transition:all .16s}
+.bucket.over{border-color:#7b4f74;background:#f1e7ef}
+.bucket h3{font-size:.86rem;text-align:center;margin-bottom:.7rem;font-weight:700}
+.bucket.pos{border-color:#c3ecda} .bucket.pos h3{color:#3e8467}
+.bucket.mixed{border-color:#729ba1} .bucket.mixed h3{color:#4a7880}
+.bucket.neg{border-color:#d4a4a5} .bucket.neg h3{color:#a55e62}
+.bucket .items{display:flex;flex-direction:column;gap:.4rem}
+.bucket .chipbtn{border-radius:12px;font-size:.8rem;padding:.4rem .6rem;width:100%}
+.bucket .chipbtn.good{border-color:#3e8467;background:#e9f8f0;color:#3e8467}
+.bucket .chipbtn.bad{border-color:#a55e62;background:#f7e9ea;color:#a55e62}
+@media (max-width:640px){.buckets{grid-template-columns:1fr}.bucket{min-height:110px}}
+
+.typehead{text-align:left;margin-bottom:1rem}
+.typehead h2{font-size:1.15rem;margin-bottom:.5rem}
+.typehead p{font-size:.86rem;margin-bottom:0}
+.sentence{background:#ffffff;border:1px solid #dfe8e3;border-radius:18px;padding:1.5rem;box-shadow:0 10px 28px rgba(60,86,99,.09);font-family:Georgia,"Times New Roman",serif;font-size:1.05rem;line-height:2.1;margin-bottom:1rem}
+.blank{display:inline-block;min-width:180px;border-bottom:2.5px dashed #729ba1;background:#e8f2f3;border-radius:6px 6px 0 0;padding:0 .4rem;color:#4a7880;text-align:center;font-style:italic;font-size:.9em}
+.blank.ok{border-bottom-color:#3e8467;background:#e9f8f0;color:#3e8467;font-style:normal;font-weight:700}
+.blank.no{border-bottom-color:#a55e62;background:#f7e9ea;color:#a55e62;font-style:normal;font-weight:700}
+.answerrow{display:flex;gap:.55rem;flex-wrap:wrap;align-items:center;margin-bottom:.7rem}
+input[type=text]{flex:1;min-width:220px;background:#ffffff;border:1.5px solid #ccdad3;border-radius:14px;padding:.75rem 1rem;font-size:.95rem;color:#3c5663;font-family:inherit}
+input[type=text]:focus{border-color:#7b4f74;outline:none}
+input[type=text].ok{border-color:#3e8467;background:#e9f8f0}
+input[type=text].no{border-color:#a55e62;background:#f7e9ea}
+.hintline{font-size:.82rem;color:#5f7a86;margin-bottom:.6rem;min-height:1.2rem}
+.hintline b{color:#7b4f74}
+.typenav{display:flex;justify-content:center;gap:.65rem;flex-wrap:wrap;margin-top:.5rem}
+.rulist{margin-top:1.3rem;text-align:left}
+.rulist .miss .a{color:#7b4f74}
+
+.nav{display:flex;gap:.5rem;flex-wrap:wrap;margin:0 0 1.35rem}
+.navtab{background:#ffffff;border:1.5px solid #ccdad3;color:#3c5663;border-radius:999px;padding:.6rem 1.15rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .18s;font-family:inherit}
+.navtab:hover{border-color:#906088;background:#f1e7ef}
+.navtab.active{background:#7b4f74;border-color:#7b4f74;color:#fff;box-shadow:0 4px 14px rgba(123,79,116,.30)}
+.navtab:focus-visible{outline:2px solid #7b4f74;outline-offset:2px}
+.acthead{display:flex;justify-content:space-between;align-items:center;gap:.8rem;flex-wrap:wrap;margin-bottom:1rem}
+.acthead h2{font-size:1.2rem;letter-spacing:-.01em}
+.acthead .badge{box-shadow:none}
+.acthead h2 .arrow{color:#a96e71}
+</style>
+</head>
+<body>
+<div class="app">
+<header><div><div class="kicker">🌸 Films, Feelings &amp; Home Remedies</div><h1>Spring Study Hub <span class="arrow">·</span> Five activities</h1></div><div class="badge">41 phrases · works offline</div></header>
+<nav class="nav" role="tablist" aria-label="Activities">
+<button class="navtab active" id="nav-0" role="tab" aria-selected="true">🃏 EN → RU</button>
+<button class="navtab" id="nav-1" role="tab" aria-selected="false">🃏 RU → EN</button>
+<button class="navtab" id="nav-2" role="tab" aria-selected="false">🧩 Drag &amp; Drop</button>
+<button class="navtab" id="nav-3" role="tab" aria-selected="false">😍 Tone Sorter</button>
+<button class="navtab" id="nav-4" role="tab" aria-selected="false">⌨️ Type the Phrase</button>
+</nav>
+<section class="activity" id="act-0" role="tabpanel" aria-labelledby="nav-0">
+<div class="acthead"><h2>English <span class="arrow">→</span> Russian</h2><span class="badge">41 cards · flip &amp; quiz</span></div>
+
+<div class="toolbar">
+  <select id="a0-sectionFilter" aria-label="Filter by theme">
+    <option value="all">All themes (41)</option>
+    <option value="1">1 · Cold Remedies (5)</option>
+    <option value="2">2 · Cinemas &amp; Streaming (4)</option>
+    <option value="3">3 · Adaptations (9)</option>
+    <option value="4">4 · Positive Reactions (12)</option>
+    <option value="5">5 · Mixed Reactions (5)</option>
+    <option value="6">6 · Negative Reactions (6)</option>
+  </select>
+  <button class="btn" id="a0-shuffleBtn">🔀 Shuffle</button>
+  <button class="btn blush" id="a0-quizBtn">🎯 Quiz</button>
+</div>
+<div class="progress"><div id="a0-progressFill"></div></div>
+<section id="a0-cardMode">
+  <div class="counter">Card <span id="a0-cardNum">1</span> of <span id="a0-cardTotal">41</span></div>
+  <div class="scene"><div class="card" id="a0-card" role="button" tabindex="0" aria-label="Flashcard — activate to flip">
+    <div class="face front">
+      <div class="chiprow"><span class="chip" id="a0-frontSec"></span><span class="chip" id="a0-frontDir"></span></div>
+      <div class="phrase" id="a0-frontText"></div><div class="hint">click card or press Space to flip</div>
+    </div>
+    <div class="face back">
+      <div class="chiprow"><span class="chip" id="a0-backSec"></span><span class="chip" id="a0-backDir"></span></div>
+      <div class="phrase" id="a0-backText"></div><div class="hint">Space — flip back · → — next card</div>
+    </div>
+  </div></div>
+  <div class="controls">
+    <button class="btn" id="a0-prevBtn">← Prev</button>
+    <button class="btn primary" id="a0-flipBtn">Flip ↻</button>
+    <button class="btn" id="a0-nextBtn">Next →</button>
+  </div>
+</section>
+<section id="a0-doneMode" hidden><div class="panel">
+  <h2>🌿 Deck complete!</h2>
+  <p>You've been through all <span id="a0-doneCount">41</span> cards in this selection.<br>Ready to test yourself?</p>
+  <div class="row"><button class="btn blush" id="a0-doneQuizBtn">Take the quiz →</button><button class="btn" id="a0-doneAgainBtn">↺ Review again</button></div>
+</div></section>
+<section id="a0-setupMode" hidden><div class="panel">
+  <h2>🎯 Quiz</h2><p id="a0-setupInfo"></p><p id="a0-setupDir" style="margin-top:-.6rem"></p>
+  <div class="row" style="margin-bottom:1.2rem">
+    <button class="btn lenbtn" data-len="10">10 questions</button>
+    <button class="btn lenbtn active" data-len="20">20 questions</button>
+    <button class="btn lenbtn" data-len="all" id="a0-allLenBtn">All</button>
+  </div>
+  <div class="row"><button class="btn primary" id="a0-startQuizBtn">Start quiz →</button><button class="btn" id="a0-setupBackBtn">← Back to cards</button></div>
+</div></section>
+<section id="a0-quizMode" hidden>
+  <div class="qmeta"><span id="a0-qNum"></span><span id="a0-qScore"></span></div>
+  <div class="qcard"><span class="chip" id="a0-qSec"></span><div class="qtext phrase" id="a0-qText"></div></div>
+  <div class="qprompt" id="a0-qPrompt"></div>
+  <div class="options" id="a0-options"></div>
+  <div class="feedback" id="a0-feedback" aria-live="polite"></div>
+  <div class="quiznav"><button class="btn primary" id="a0-nextQBtn" hidden>Next question →</button></div>
+</section>
+<section id="a0-resultMode" hidden><div class="panel">
+  <div class="ringwrap"><svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+    <circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="a0-ringFg" cx="60" cy="60" r="52" pathLength="100" transform="rotate(-90 60 60)"/>
+  </svg><div class="ringlabel" id="a0-scorePct">0%</div></div>
+  <h2 id="a0-resultMsg"></h2><p id="a0-scoreLine"></p>
+  <div class="row"><button class="btn blush" id="a0-retryBtn">↺ New quiz</button><button class="btn" id="a0-backBtn">← Back to cards</button></div>
+  <div class="misswrap" id="a0-missWrap" hidden><h3>Review your mistakes</h3><div id="a0-missList"></div></div>
+</div></section>
+
+</section>
+<section class="activity" id="act-1" role="tabpanel" aria-labelledby="nav-1" hidden>
+<div class="acthead"><h2>Russian <span class="arrow">→</span> English</h2><span class="badge">41 cards · flip &amp; quiz</span></div>
+
+<div class="toolbar">
+  <select id="a1-sectionFilter" aria-label="Filter by theme">
+    <option value="all">All themes (41)</option>
+    <option value="1">1 · Cold Remedies (5)</option>
+    <option value="2">2 · Cinemas &amp; Streaming (4)</option>
+    <option value="3">3 · Adaptations (9)</option>
+    <option value="4">4 · Positive Reactions (12)</option>
+    <option value="5">5 · Mixed Reactions (5)</option>
+    <option value="6">6 · Negative Reactions (6)</option>
+  </select>
+  <button class="btn" id="a1-shuffleBtn">🔀 Shuffle</button>
+  <button class="btn blush" id="a1-quizBtn">🎯 Quiz</button>
+</div>
+<div class="progress"><div id="a1-progressFill"></div></div>
+<section id="a1-cardMode">
+  <div class="counter">Card <span id="a1-cardNum">1</span> of <span id="a1-cardTotal">41</span></div>
+  <div class="scene"><div class="card" id="a1-card" role="button" tabindex="0" aria-label="Flashcard — activate to flip">
+    <div class="face front">
+      <div class="chiprow"><span class="chip" id="a1-frontSec"></span><span class="chip" id="a1-frontDir"></span></div>
+      <div class="phrase" id="a1-frontText"></div><div class="hint">click card or press Space to flip</div>
+    </div>
+    <div class="face back">
+      <div class="chiprow"><span class="chip" id="a1-backSec"></span><span class="chip" id="a1-backDir"></span></div>
+      <div class="phrase" id="a1-backText"></div><div class="hint">Space — flip back · → — next card</div>
+    </div>
+  </div></div>
+  <div class="controls">
+    <button class="btn" id="a1-prevBtn">← Prev</button>
+    <button class="btn primary" id="a1-flipBtn">Flip ↻</button>
+    <button class="btn" id="a1-nextBtn">Next →</button>
+  </div>
+</section>
+<section id="a1-doneMode" hidden><div class="panel">
+  <h2>🌿 Deck complete!</h2>
+  <p>You've been through all <span id="a1-doneCount">41</span> cards in this selection.<br>Ready to test yourself?</p>
+  <div class="row"><button class="btn blush" id="a1-doneQuizBtn">Take the quiz →</button><button class="btn" id="a1-doneAgainBtn">↺ Review again</button></div>
+</div></section>
+<section id="a1-setupMode" hidden><div class="panel">
+  <h2>🎯 Quiz</h2><p id="a1-setupInfo"></p><p id="a1-setupDir" style="margin-top:-.6rem"></p>
+  <div class="row" style="margin-bottom:1.2rem">
+    <button class="btn lenbtn" data-len="10">10 questions</button>
+    <button class="btn lenbtn active" data-len="20">20 questions</button>
+    <button class="btn lenbtn" data-len="all" id="a1-allLenBtn">All</button>
+  </div>
+  <div class="row"><button class="btn primary" id="a1-startQuizBtn">Start quiz →</button><button class="btn" id="a1-setupBackBtn">← Back to cards</button></div>
+</div></section>
+<section id="a1-quizMode" hidden>
+  <div class="qmeta"><span id="a1-qNum"></span><span id="a1-qScore"></span></div>
+  <div class="qcard"><span class="chip" id="a1-qSec"></span><div class="qtext phrase" id="a1-qText"></div></div>
+  <div class="qprompt" id="a1-qPrompt"></div>
+  <div class="options" id="a1-options"></div>
+  <div class="feedback" id="a1-feedback" aria-live="polite"></div>
+  <div class="quiznav"><button class="btn primary" id="a1-nextQBtn" hidden>Next question →</button></div>
+</section>
+<section id="a1-resultMode" hidden><div class="panel">
+  <div class="ringwrap"><svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+    <circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="a1-ringFg" cx="60" cy="60" r="52" pathLength="100" transform="rotate(-90 60 60)"/>
+  </svg><div class="ringlabel" id="a1-scorePct">0%</div></div>
+  <h2 id="a1-resultMsg"></h2><p id="a1-scoreLine"></p>
+  <div class="row"><button class="btn blush" id="a1-retryBtn">↺ New quiz</button><button class="btn" id="a1-backBtn">← Back to cards</button></div>
+  <div class="misswrap" id="a1-missWrap" hidden><h3>Review your mistakes</h3><div id="a1-missList"></div></div>
+</div></section>
+
+</section>
+<section class="activity" id="act-2" role="tabpanel" aria-labelledby="nav-2" hidden>
+<div class="acthead"><h2>Drag &amp; Drop <span class="arrow">·</span> Two texts</h2><span class="badge">2 texts · 25 gaps</span></div>
+
+<div class="tabs">
+  <button class="tab dndtab active">Text 1 · Disappointing movie</button>
+  <button class="tab dndtab">Text 2 · Good adaptation</button>
+</div>
+<div class="panel dndhead">
+  <h2 id="a2-dndTitle"></h2>
+  <p>Drag an English phrase from the box into a gap — the Russian hint shows the meaning.
+  You can also <b>tap a phrase, then tap a gap</b>. Tap a filled gap to send its phrase back.</p>
+</div>
+<div class="progress"><div id="a2-progressFill"></div></div>
+<div class="bankwrap"><div class="banklabel">WORD BANK — ENGLISH EQUIVALENTS</div><div class="bank" id="a2-bank"></div></div>
+<div class="dndtext" id="a2-dndText"></div>
+<div class="dndbar">
+  <span class="status" id="a2-dndStatus"></span>
+  <button class="btn primary" id="a2-checkBtn">Check answers</button>
+  <button class="btn" id="a2-resetBtn">↺ Reset</button>
+</div>
+<div class="feedback" id="a2-dndFeedback" aria-live="polite"></div>
+
+</section>
+<section class="activity" id="act-3" role="tabpanel" aria-labelledby="nav-3" hidden>
+<div class="acthead"><h2>Tone Sorter <span class="arrow">·</span> Reactions</h2><span class="badge">23 phrases · 3 buckets</span></div>
+
+<div class="panel sorthead">
+  <h2>😍 😐  Sort the reactions by tone</h2>
+  <p>Drag each phrase into the bucket that matches its tone — or <b>tap a phrase, then tap a bucket</b>.
+  Tap a placed phrase to send it back to the pool.</p>
+</div>
+<div class="progress"><div id="a3-progressFill"></div></div>
+<div class="pool" id="a3-pool"></div>
+<div class="buckets">
+  <div class="bucket pos" id="a3-zone-pos"><h3>😍 Positive</h3><div class="items" id="a3-bucket-pos"></div></div>
+  <div class="bucket mixed" id="a3-zone-mixed"><h3>😐 Mixed / neutral</h3><div class="items" id="a3-bucket-mixed"></div></div>
+  <div class="bucket neg" id="a3-zone-neg"><h3>😞 Negative</h3><div class="items" id="a3-bucket-neg"></div></div>
+</div>
+<div class="dndbar">
+  <span class="status" id="a3-sortStatus"></span>
+  <button class="btn primary" id="a3-sortCheckBtn">Check answers</button>
+  <button class="btn" id="a3-sortResetBtn">↺ Reset</button>
+</div>
+<div class="feedback" id="a3-sortFeedback" aria-live="polite"></div>
+
+</section>
+<section class="activity" id="act-4" role="tabpanel" aria-labelledby="nav-4" hidden>
+<div class="acthead"><h2>Type the Phrase <span class="arrow">·</span> Gap-fill</h2><span class="badge">29 sentences</span></div>
+
+<div class="panel typehead">
+  <h2>⌨️ Type the missing phrase</h2>
+  <p>Read the sentence and type the English phrase that fills the gap. Press <b>Hint</b> for the Russian meaning,
+  or <b>Show answer</b> if you're stuck. Spelling and word order matter; capital letters don't.</p>
+</div>
+<div class="progress"><div id="a4-progressFill"></div></div>
+<section id="a4-typeMode">
+  <div class="qmeta"><span id="a4-typeNum"></span><span id="a4-typeScore"></span></div>
+  <div class="sentence"><span class="chip" id="a4-typeSec"></span><br>
+    <span id="a4-sentBefore"></span><span class="blank" id="a4-blank"></span><span id="a4-sentAfter"></span>
+  </div>
+  <div class="answerrow">
+    <input type="text" id="a4-answerInput" placeholder="type the phrase…" autocomplete="off" autocapitalize="off" spellcheck="false">
+    <button class="btn primary" id="a4-checkTypeBtn">Check</button>
+  </div>
+  <div class="hintline" id="a4-hintLine"></div>
+  <div class="feedback" id="a4-typeFeedback" aria-live="polite"></div>
+  <div class="typenav">
+    <button class="btn lav" id="a4-hintBtn">💡 Hint</button>
+    <button class="btn" id="a4-revealBtn">Show answer</button>
+    <button class="btn primary" id="a4-typeNextBtn" hidden>Next sentence →</button>
+  </div>
+</section>
+<section id="a4-typeResultMode" hidden><div class="panel">
+  <div class="ringwrap"><svg class="ring" viewBox="0 0 120 120" aria-hidden="true">
+    <circle class="bg" cx="60" cy="60" r="52"/><circle class="fg" id="a4-typeRingFg" cx="60" cy="60" r="52" pathLength="100" transform="rotate(-90 60 60)"/>
+  </svg><div class="ringlabel" id="a4-typePct">0%</div></div>
+  <h2 id="a4-typeResultMsg"></h2><p id="a4-typeScoreLine"></p>
+  <div class="row"><button class="btn blush" id="a4-typeRetryBtn">↺ Try again</button></div>
+  <div class="misswrap rulist" id="a4-typeMissWrap" hidden><h3>Phrases to review</h3><div id="a4-typeMissList"></div></div>
+</div></section>
+
+</section>
+<footer>Films, Feelings &amp; Home Remedies · 41 phrases · 5 activities in one file · works offline</footer>
+</div>
+<noscript><p style="text-align:center">Please enable JavaScript.</p></noscript>
+<script>
+"use strict";
+const DATA=[{"en": "to apply / put on mustard plasters", "ru": "поставить горчичники", "sec": 1}, {"en": "the soles of your feet", "ru": "ступни (подошвы ног)", "sec": 1}, {"en": "to soak your feet in a basin of hot water / do a hot foot soak", "ru": "греть ноги в тазу с горячей водой", "sec": 1}, {"en": "to warm yourself up thoroughly / get warmed right through", "ru": "хорошо прогреться (насквозь)", "sec": 1}, {"en": "to get a good sweat going", "ru": "хорошо пропотеть", "sec": 1}, {"en": "traditional cinemas / movie theaters", "ru": "обычные (офлайн) кинотеатры", "sec": 2}, {"en": "to die out", "ru": "вымирать, постепенно исчезать (о бизнесе, трендах, традициях)", "sec": 2}, {"en": "to take over", "ru": "захватить рынок, вытеснить, стать главным/доминирующим", "sec": 2}, {"en": "to take a huge hit", "ru": "сильно пострадать (о бизнесе или индустрии)", "sec": 2}, {"en": "film / movie / screen adaptation", "ru": "экранизация", "sec": 3}, {"en": "big-screen adaptation", "ru": "экранизация для большого экрана (кинотеатров)", "sec": 3}, {"en": "animated adaptation / animated version", "ru": "мульт-экранизация, анимационная версия", "sec": 3}, {"en": "live-action adaptation / remake", "ru": "игровой фильм (с живыми актерами), снятый по мультфильму или книге", "sec": 3}, {"en": "to be adapted into a movie / made into a film", "ru": "быть экранизированным", "sec": 3}, {"en": "to keep the key scenes from the book", "ru": "оставить ключевые сцены из книги", "sec": 3}, {"en": "to pull out the most important moments", "ru": "отобрать / выделить самые важные моменты", "sec": 3}, {"en": "to lift the best lines/scenes straight from the book", "ru": "перенести лучшие реплики/сцены прямо из книги", "sec": 3}, {"en": "to capture the key passages", "ru": "передать ключевые эпизоды/отрывки", "sec": 3}, {"en": "I was blown away (by...)", "ru": "я был в полном восторге / потрясен", "sec": 4}, {"en": "It blew my mind", "ru": "это поразило мое воображение", "sec": 4}, {"en": "I was stunned (by...)", "ru": "я был ошеломлен / поражен до глубины души", "sec": 4}, {"en": "I was hooked (from the very beginning)", "ru": "меня затянуло / зацепило с самого начала", "sec": 4}, {"en": "It left a lasting impression on me", "ru": "это оставило у меня неизгладимое впечатление", "sec": 4}, {"en": "I was really taken with...", "ru": "мне очень понравилось / меня покорило...", "sec": 4}, {"en": "It really struck a chord with me", "ru": "это задело меня за живое / отозвалось во мне", "sec": 4}, {"en": "I couldn't take my eyes off the screen / I was glued to the screen", "ru": "я не мог оторваться от экрана / прилип к экрану", "sec": 4}, {"en": "It kept me on the edge of my seat", "ru": "держало в напряжении до самого конца", "sec": 4}, {"en": "It was a real tearjerker / It brought a lump to my throat", "ru": "фильм вышиб слезу / ком к горлу подступил", "sec": 4}, {"en": "It gave me goosebumps", "ru": "у меня аж мурашки по коже побежали", "sec": 4}, {"en": "It was a breath of fresh air", "ru": "это было как глоток свежего воздуха (оригинальный, свежий фильм)", "sec": 4}, {"en": "It was a decent watch / worth a watch", "ru": "неплохой фильм на один раз / стоит посмотреть", "sec": 5}, {"en": "It was a bit hit-or-miss", "ru": "фильм получился неровным: что-то удалось, а что-то нет", "sec": 5}, {"en": "It didn't quite live up to the hype", "ru": "фильм не совсем оправдал шум вокруг него", "sec": 5}, {"en": "It's not really my cup of tea", "ru": "это просто не совсем в моем вкусе", "sec": 5}, {"en": "It's a slow burn", "ru": "фильм разгоняется медленно (затянутое начало, но потом затягивает)", "sec": 5}, {"en": "I was bored to tears / bored out of my mind", "ru": "мне было смертельно скучно", "sec": 6}, {"en": "It failed to impress me / It fell completely flat", "ru": "фильм вообще не впечатлил / провалился по эмоциям", "sec": 6}, {"en": "It was a total letdown", "ru": "это было полное разочарование", "sec": 6}, {"en": "It was a mere repetition of... / Just a cheap copy of...", "ru": "это просто жалкое повторение / дешевая копия...", "sec": 6}, {"en": "The ending ruined the whole experience / left a bad taste in my mouth", "ru": "финал испортил всё впечатление / оставил неприятный осадок", "sec": 6}, {"en": "I struggled to sit through it", "ru": "я с трудом досидел до конца / еле досмотрел", "sec": 6}];
+const THEMES={"1": {"name": "Cold Remedies", "icon": "🌡️", "c": "#3e8467", "l": "#e9f8f0"}, "2": {"name": "Cinemas & Streaming", "icon": "🎬", "c": "#3c5663", "l": "#e7eef1"}, "3": {"name": "Adaptations", "icon": "📚", "c": "#7b4f74", "l": "#f1e7ef"}, "4": {"name": "Positive Reactions", "icon": "😍", "c": "#3e8467", "l": "#e9f8f0"}, "5": {"name": "Mixed Reactions", "icon": "😐", "c": "#4a7880", "l": "#e8f2f3"}, "6": {"name": "Negative Reactions", "icon": "😞", "c": "#a55e62", "l": "#f7e9ea"}};
+const DND=[{"title": "Text 1 · A disappointing movie", "chips": [{"id": "c1", "en": "it was a total letdown"}, {"id": "c2", "en": "it was a decent watch"}, {"id": "c3", "en": "kept me on the edge of my seat"}, {"id": "c4", "en": "a mere repetition of"}, {"id": "c5", "en": "I was bored to tears"}, {"id": "c6", "en": "struggled to sit through it"}, {"id": "c7", "en": "failed to impress me"}, {"id": "c8", "en": "fell completely flat"}, {"id": "c9", "en": "ruined the whole experience"}, {"id": "c10", "en": "worth a watch"}, {"id": "c11", "en": "didn't live up to the hype"}], "gaps": [{"ru": "это было полное разочарование", "accept": ["c1"]}, {"ru": "неплохой фильм на один раз", "accept": ["c2"]}, {"ru": "держало меня в напряжении до самого конца", "accept": ["c3"]}, {"ru": "просто жалкое повторение", "accept": ["c4"]}, {"ru": "мне было смертельно скучно", "accept": ["c5"]}, {"ru": "я с трудом досидел до конца", "accept": ["c6"]}, {"ru": "не впечатлил меня", "accept": ["c7"]}, {"ru": "провалились по эмоциям", "accept": ["c8"]}, {"ru": "испортил всё впечатление", "accept": ["c9"]}, {"ru": "стоит посмотреть", "accept": ["c10"]}, {"ru": "не оправдал шум вокруг него", "accept": ["c11"]}], "paras": [["To be honest, I had huge expectations for that movie, especially with all the buzz online, so overall ", {"g": 0}, ". Don't get me wrong — visually, ", {"g": 1}, ", and the opening scene actually ", {"g": 2}, " for a few minutes."], ["Unfortunately, after that, the plot became really predictable. Honestly, the whole second half felt like ", {"g": 3}, " every cliché we've seen a hundred times before. By the middle of the film, ", {"g": 4}, " and really ", {"g": 5}, "."], ["The main problem is that the story ", {"g": 6}, " emotionally — the dramatic moments just ", {"g": 7}, ", and the rushed ending ", {"g": 8}, ". Maybe if you're a die-hard fan of the genre, it's ", {"g": 9}, ", but for me, it just ", {"g": 10}, "."]]}, {"title": "Text 2 · A surprisingly good adaptation", "chips": [{"id": "d1", "en": "is adapted into a movie"}, {"id": "d2", "en": "big-screen adaptations"}, {"id": "d3", "en": "screen adaptation"}, {"id": "d4", "en": "I was completely blown away by"}, {"id": "d5", "en": "kept all the key scenes from the book"}, {"id": "d6", "en": "lifted some of the best dialogue straight from the novel"}, {"id": "d7", "en": "I was hooked from the very beginning"}, {"id": "d8", "en": "I couldn't take my eyes off the screen"}, {"id": "d9", "en": "struck a chord with me"}, {"id": "d10", "en": "left a lasting impression"}, {"id": "d11", "en": "traditional cinemas have kind of started to die out"}, {"id": "d12", "en": "streaming has completely taken over"}, {"id": "d13", "en": "film adaptation"}, {"id": "d14", "en": "animated version"}], "gaps": [{"ru": "экранизируют / делают фильм по книге", "accept": ["d1"]}, {"ru": "экранизации для большого экрана", "accept": ["d2"]}, {"ru": "экранизация", "accept": ["d3", "d13"]}, {"ru": "я был в полном восторге от того,", "accept": ["d4"]}, {"ru": "оставил все ключевые сцены из книги", "accept": ["d5"]}, {"ru": "перенёс лучшие реплики прямо из романа", "accept": ["d6"]}, {"ru": "меня затянуло с самого начала", "accept": ["d7"]}, {"ru": "я не мог оторваться от экрана", "accept": ["d8"]}, {"ru": "задело меня за живое", "accept": ["d9"]}, {"ru": "оставило неизгладимое впечатление", "accept": ["d10"]}, {"ru": "обычные кинотеатры начали постепенно вымирать", "accept": ["d11"]}, {"ru": "стриминг полностью захватил рынок", "accept": ["d12"]}, {"ru": "экранизация", "accept": ["d13", "d3"]}, {"ru": "анимационная версия", "accept": ["d14"]}], "paras": [["Honestly, I love reading, so I'm always a bit skeptical when my favorite novel ", {"g": 0}, ". Usually, ", {"g": 1}, " leave out too much of the plot. However, I recently watched a ", {"g": 2}, " of a classic novel, and ", {"g": 3}, " how well they did it."], ["Even though they couldn't include everything, the director ", {"g": 4}, " and even ", {"g": 5}, ". ", {"g": 6}, " — seriously, ", {"g": 7}, ". The ending really ", {"g": 8}, " and ", {"g": 9}, " that stayed with me for days."], ["The only sad part is that I watched it at home. Ever since COVID, ", {"g": 10}, " because ", {"g": 11}, ". While I love the convenience of watching movies on my couch, nothing really beats seeing a great ", {"g": 12}, " — or even a beautifully made ", {"g": 13}, " — on the big screen."]]}];
+const TONE=[{"id": "t0", "en": "I was blown away (by...)", "ru": "я был в полном восторге / потрясен", "tone": "pos"}, {"id": "t1", "en": "It blew my mind", "ru": "это поразило мое воображение", "tone": "pos"}, {"id": "t2", "en": "I was stunned (by...)", "ru": "я был ошеломлен / поражен до глубины души", "tone": "pos"}, {"id": "t3", "en": "I was hooked (from the very beginning)", "ru": "меня затянуло / зацепило с самого начала", "tone": "pos"}, {"id": "t4", "en": "It left a lasting impression on me", "ru": "это оставило у меня неизгладимое впечатление", "tone": "pos"}, {"id": "t5", "en": "I was really taken with...", "ru": "мне очень понравилось / меня покорило...", "tone": "pos"}, {"id": "t6", "en": "It really struck a chord with me", "ru": "это задело меня за живое / отозвалось во мне", "tone": "pos"}, {"id": "t7", "en": "I couldn't take my eyes off the screen / I was glued to the screen", "ru": "я не мог оторваться от экрана / прилип к экрану", "tone": "pos"}, {"id": "t8", "en": "It kept me on the edge of my seat", "ru": "держало в напряжении до самого конца", "tone": "pos"}, {"id": "t9", "en": "It was a real tearjerker / It brought a lump to my throat", "ru": "фильм вышиб слезу / ком к горлу подступил", "tone": "pos"}, {"id": "t10", "en": "It gave me goosebumps", "ru": "у меня аж мурашки по коже побежали", "tone": "pos"}, {"id": "t11", "en": "It was a breath of fresh air", "ru": "это было как глоток свежего воздуха (оригинальный, свежий фильм)", "tone": "pos"}, {"id": "t12", "en": "It was a decent watch / worth a watch", "ru": "неплохой фильм на один раз / стоит посмотреть", "tone": "mixed"}, {"id": "t13", "en": "It was a bit hit-or-miss", "ru": "фильм получился неровным: что-то удалось, а что-то нет", "tone": "mixed"}, {"id": "t14", "en": "It didn't quite live up to the hype", "ru": "фильм не совсем оправдал шум вокруг него", "tone": "mixed"}, {"id": "t15", "en": "It's not really my cup of tea", "ru": "это просто не совсем в моем вкусе", "tone": "mixed"}, {"id": "t16", "en": "It's a slow burn", "ru": "фильм разгоняется медленно (затянутое начало, но потом затягивает)", "tone": "mixed"}, {"id": "t17", "en": "I was bored to tears / bored out of my mind", "ru": "мне было смертельно скучно", "tone": "neg"}, {"id": "t18", "en": "It failed to impress me / It fell completely flat", "ru": "фильм вообще не впечатлил / провалился по эмоциям", "tone": "neg"}, {"id": "t19", "en": "It was a total letdown", "ru": "это было полное разочарование", "tone": "neg"}, {"id": "t20", "en": "It was a mere repetition of... / Just a cheap copy of...", "ru": "это просто жалкое повторение / дешевая копия...", "tone": "neg"}, {"id": "t21", "en": "The ending ruined the whole experience / left a bad taste in my mouth", "ru": "финал испортил всё впечатление / оставил неприятный осадок", "tone": "neg"}, {"id": "t22", "en": "I struggled to sit through it", "ru": "я с трудом досидел до конца / еле досмотрел", "tone": "neg"}];
+const TYPE=[{"sec": 1, "before": "You've caught a chill — you should ", "after": " tonight and go straight to bed.", "answers": ["apply mustard plasters", "put on mustard plasters"], "ru": "поставить горчичники"}, {"sec": 1, "before": "After the long walk in the snow, massage ", "after": " to get the blood moving.", "answers": ["the soles of your feet"], "ru": "ступни (подошвы ног)"}, {"sec": 1, "before": "Grandma's old remedy: ", "after": " for ten minutes before bed.", "answers": ["soak your feet in a basin of hot water", "do a hot foot soak"], "ru": "греть ноги в тазу с горячей водой"}, {"sec": 1, "before": "Come in from the cold and drink this tea to ", "after": " .", "answers": ["warm yourself up thoroughly", "get warmed right through"], "ru": "хорошо прогреться (насквозь)"}, {"sec": 1, "before": "A hot bath with ginger helps you ", "after": " and feels great when you're ill.", "answers": ["get a good sweat going"], "ru": "хорошо пропотеть"}, {"sec": 2, "before": "Twenty years ago ", "after": " were the only place to see a new release.", "answers": ["traditional cinemas", "movie theaters", "traditional cinemas / movie theaters"], "ru": "обычные (офлайн) кинотеатры"}, {"sec": 2, "before": "DVD rental shops began to ", "after": " once streaming appeared.", "answers": ["die out"], "ru": "вымирать, постепенно исчезать"}, {"sec": 2, "before": "In just a few years, streaming platforms managed to ", "after": " completely.", "answers": ["take over"], "ru": "захватить рынок, вытеснить"}, {"sec": 2, "before": "Ticket sales ", "after": " during the pandemic, and many screens never reopened.", "answers": ["took a huge hit", "take a huge hit"], "ru": "сильно пострадать"}, {"sec": 3, "before": "The novel finally ", "after": " last spring, ten years after it was published.", "answers": ["was adapted into a movie", "was made into a film"], "ru": "быть экранизированным"}, {"sec": 3, "before": "Fans were relieved that the director managed to ", "after": " .", "answers": ["keep the key scenes from the book"], "ru": "оставить ключевые сцены из книги"}, {"sec": 3, "before": "A good editor knows how to ", "after": " without losing the story.", "answers": ["pull out the most important moments"], "ru": "отобрать / выделить самые важные моменты"}, {"sec": 3, "before": "The screenwriter decided to ", "after": " , word for word.", "answers": ["lift the best lines straight from the book", "lift the best scenes straight from the book"], "ru": "перенести лучшие реплики/сцены прямо из книги"}, {"sec": 3, "before": "The film somehow manages to ", "after": " that readers love most.", "answers": ["capture the key passages"], "ru": "передать ключевые эпизоды/отрывки"}, {"sec": 4, "before": "The final ten minutes ", "after": " — I sat there in complete silence.", "answers": ["blew my mind"], "ru": "это поразило мое воображение"}, {"sec": 4, "before": "Honestly, ", "after": " ; I've already watched it twice.", "answers": ["i was hooked from the very beginning", "i was hooked"], "ru": "меня затянуло с самого начала"}, {"sec": 4, "before": "That quiet scene about his father really ", "after": " .", "answers": ["struck a chord with me"], "ru": "это задело меня за живое / отозвалось во мне"}, {"sec": 4, "before": "The whole thriller ", "after": " — I barely breathed for two hours.", "answers": ["kept me on the edge of my seat"], "ru": "держало в напряжении до самого конца"}, {"sec": 4, "before": "When the dog found his way home, it ", "after": " , I'm not ashamed to say.", "answers": ["brought a lump to my throat", "was a real tearjerker"], "ru": "ком к горлу подступил / вышиб слезу"}, {"sec": 4, "before": "After ten identical sequels, this film was ", "after": " .", "answers": ["a breath of fresh air"], "ru": "как глоток свежего воздуха"}, {"sec": 5, "before": "Some jokes landed, others didn't — the sequel was a bit ", "after": " .", "answers": ["hit-or-miss", "hit or miss"], "ru": "неровным: что-то удалось, а что-то нет"}, {"sec": 5, "before": "Everyone online said it was a masterpiece, but it didn't quite ", "after": " .", "answers": ["live up to the hype"], "ru": "оправдать шум вокруг него"}, {"sec": 5, "before": "It's well made, but musicals aren't really ", "after": " .", "answers": ["my cup of tea"], "ru": "не совсем в моем вкусе"}, {"sec": 5, "before": "Don't give up after twenty minutes — it's a ", "after": " and the payoff is worth it.", "answers": ["slow burn"], "ru": "разгоняется медленно"}, {"sec": 6, "before": "Nothing happened for two hours; I was ", "after": " .", "answers": ["bored to tears", "bored out of my mind"], "ru": "мне было смертельно скучно"}, {"sec": 6, "before": "The jokes ", "after": " ; nobody in the cinema even smiled.", "answers": ["fell completely flat", "failed to impress me"], "ru": "провалился по эмоциям / не впечатлил"}, {"sec": 6, "before": "With that cast and that budget, the film was ", "after": " .", "answers": ["a total letdown"], "ru": "полное разочарование"}, {"sec": 6, "before": "I ", "after": " — I checked my phone at least ten times.", "answers": ["struggled to sit through it"], "ru": "я с трудом досидел до конца"}, {"sec": 6, "before": "That twist ", "after": " and I left the cinema annoyed.", "answers": ["ruined the whole experience", "left a bad taste in my mouth"], "ru": "испортил всё впечатление / оставил неприятный осадок"}];
+
+function shuffleArr(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function el(tag,cls,txt){const e=document.createElement(tag);if(cls)e.className=cls;if(txt!==undefined)e.textContent=txt;return e;}
+function themeChip(node,sec){const t=THEMES[sec];node.textContent=t.icon+" "+sec+" · "+t.name;node.style.color=t.c;node.style.borderColor=t.c;node.style.background=t.l;}
+function showFeedback(node,txt,good){node.textContent=txt;node.className="feedback "+(good?"good":"bad");}
+
+(function(){
+const root=document.getElementById("act-0");
+const $=id=>document.getElementById("a0-"+id);
+const SRC="en",TGT="ru",SRC_NAME="English",TGT_NAME="Russian";
+const DIR_LABEL="EN → RU";
+$("frontDir").textContent=DIR_LABEL;$("frontDir").style.color="#a96e71";$("frontDir").style.borderColor="#deb6b7";
+$("backDir").textContent="RUSSIAN";$("backDir").style.color="#7b4f74";$("backDir").style.borderColor="#906088";
+$("qPrompt").textContent="Choose the correct Russian translation";
+
+let pool=DATA.slice(), order=pool.map((_,i)=>i), pos=0, flipped=false, mode="card", quiz=null, quizLen=20;
+function setMode(m){mode=m;["card","done","setup","quiz","result"].forEach(k=>{$(k+"Mode").hidden=(k!==m);});}
+function fit(node,txt){node.classList.toggle("long",txt.length>50);node.classList.toggle("verylong",txt.length>85);}
+function cur(){return pool[order[pos]];}
+function renderCard(){
+  const d=cur(), f=d[SRC], b=d[TGT];
+  $("frontText").textContent=f; $("backText").textContent=b;
+  fit($("frontText"),f); fit($("backText"),b);
+  themeChip($("frontSec"),d.sec); themeChip($("backSec"),d.sec);
+  $("cardNum").textContent=pos+1; $("cardTotal").textContent=order.length;
+  $("progressFill").style.width=((pos+1)/order.length*100)+"%";
+  $("card").classList.toggle("flipped",flipped);
+  $("prevBtn").disabled=(pos===0);
+  $("nextBtn").textContent=(pos===order.length-1)?"Finish ✓":"Next →";
+}
+function goNext(){if(pos<order.length-1){pos++;flipped=false;renderCard();}else{setMode("done");$("doneCount").textContent=order.length;$("progressFill").style.width="100%";}}
+function goPrev(){if(pos>0){pos--;flipped=false;renderCard();}}
+function doFlip(){flipped=!flipped;$("card").classList.toggle("flipped",flipped);}
+function doShuffle(){shuffleArr(order);pos=0;flipped=false;setMode("card");renderCard();}
+function applyFilter(){const v=$("sectionFilter").value;pool=(v==="all")?DATA.slice():DATA.filter(d=>String(d.sec)===v);order=pool.map((_,i)=>i);pos=0;flipped=false;setMode("card");renderCard();}
+function selName(){const v=$("sectionFilter").value;return v==="all"?"All six themes":v+" · "+THEMES[+v].name;}
+function showSetup(){setMode("setup");$("allLenBtn").textContent="All ("+pool.length+")";$("setupInfo").textContent="Questions come from: "+selName()+".";$("setupDir").textContent="You will see the "+SRC_NAME+" phrase and choose the "+TGT_NAME+" translation.";}
+function pickLen(n,btn){quizLen=n;root.querySelectorAll(".lenbtn").forEach(b=>b.classList.remove("active"));btn.classList.add("active");}
+function startQuiz(){
+  const src=shuffleArr(pool.slice());
+  const n=(quizLen==="all")?src.length:Math.min(quizLen,src.length);
+  quiz={items:src.slice(0,n).map(it=>{const others=shuffleArr(pool.filter(x=>x!==it)).slice(0,3);const opts=shuffleArr([it].concat(others));return{it:it,opts:opts,correct:opts.indexOf(it)};}),i:0,score:0,mistakes:[],answered:false};
+  setMode("quiz");renderQuestion();
+}
+function renderQuestion(){
+  const q=quiz.items[quiz.i];quiz.answered=false;
+  $("qNum").textContent="Question "+(quiz.i+1)+" / "+quiz.items.length;
+  $("qScore").textContent="Score: "+quiz.score;
+  $("qText").textContent=q.it[SRC];fit($("qText"),q.it[SRC]);themeChip($("qSec"),q.it.sec);
+  const box=$("options");box.innerHTML="";
+  q.opts.forEach((o,idx)=>{const b=el("button","opt");const k=el("span","key",idx+1);const s=el("span","txt",o[TGT]);b.appendChild(k);b.appendChild(s);b.addEventListener("click",()=>answer(idx));box.appendChild(b);});
+  $("feedback").textContent="";$("feedback").className="feedback";
+  $("nextQBtn").hidden=true;
+  $("progressFill").style.width=(quiz.i/quiz.items.length*100)+"%";
+}
+function answer(idx){
+  if(quiz.answered)return;quiz.answered=true;
+  const q=quiz.items[quiz.i], btns=Array.prototype.slice.call($("options").children);
+  btns.forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.classList.add("correct");});
+  if(idx===q.correct){quiz.score++;showFeedback($("feedback"),"✓ Correct!",true);}
+  else{btns[idx].classList.add("wrong");quiz.mistakes.push({it:q.it,chosen:q.opts[idx][TGT]});showFeedback($("feedback"),"✗ Not quite — the correct answer is highlighted.",false);}
+  $("qScore").textContent="Score: "+quiz.score;
+  $("progressFill").style.width=((quiz.i+1)/quiz.items.length*100)+"%";
+  $("nextQBtn").hidden=false;
+  $("nextQBtn").textContent=(quiz.i===quiz.items.length-1)?"See results →":"Next question →";
+  $("nextQBtn").focus();
+}
+function nextQuestion(){quiz.i++;if(quiz.i>=quiz.items.length)showResults();else renderQuestion();}
+function showResults(){
+  setMode("result");
+  const n=quiz.items.length,pct=Math.round(quiz.score/n*100);
+  $("scorePct").textContent=pct+"%";$("scoreLine").textContent=quiz.score+" / "+n+" correct";
+  $("resultMsg").textContent=pct>=90?"Outstanding! 🏆":pct>=70?"Great job! 🎉":pct>=50?"Good effort — keep going! 💪":"Keep practising — you'll get there! 🌿";
+  const ring=$("ringFg");ring.style.strokeDashoffset=100;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ring.style.strokeDashoffset=100-pct;}));
+  const list=$("missList");list.innerHTML="";
+  if(!quiz.mistakes.length){$("missWrap").hidden=true;}
+  else{$("missWrap").hidden=false;quiz.mistakes.forEach(m=>{const d=el("div","miss");d.appendChild(el("div","q",m.it[SRC]));d.appendChild(el("div","a","→ "+m.it[TGT]));d.appendChild(el("div","w","your answer: "+m.chosen));list.appendChild(d);});}
+  $("progressFill").style.width="100%";
+}
+function backToCards(){pos=0;flipped=false;setMode("card");renderCard();}
+$("sectionFilter").addEventListener("change",applyFilter);
+$("shuffleBtn").addEventListener("click",doShuffle);
+$("quizBtn").addEventListener("click",showSetup);
+$("card").addEventListener("click",doFlip);
+$("prevBtn").addEventListener("click",goPrev);
+$("nextBtn").addEventListener("click",goNext);
+$("flipBtn").addEventListener("click",doFlip);
+$("doneQuizBtn").addEventListener("click",showSetup);
+$("doneAgainBtn").addEventListener("click",backToCards);
+$("startQuizBtn").addEventListener("click",startQuiz);
+$("setupBackBtn").addEventListener("click",backToCards);
+$("nextQBtn").addEventListener("click",nextQuestion);
+$("retryBtn").addEventListener("click",startQuiz);
+$("backBtn").addEventListener("click",backToCards);
+root.querySelectorAll(".lenbtn").forEach(b=>{b.addEventListener("click",()=>pickLen(b.dataset.len==="all"?"all":+b.dataset.len,b));});
+document.addEventListener("keydown",e=>{if(root.hidden)return;
+  const inter=e.target&&e.target.closest&&e.target.closest("button, select, a, input");
+  if((e.key===" "||e.key==="Enter")&&inter)return;
+  if(mode==="card"){
+    if(e.key==="ArrowRight"){e.preventDefault();goNext();}
+    else if(e.key==="ArrowLeft"){e.preventDefault();goPrev();}
+    else if(e.key===" "||e.key==="Enter"){e.preventDefault();doFlip();}
+  }else if(mode==="quiz"){
+    if(!quiz.answered&&["1","2","3","4"].indexOf(e.key)!==-1){const i=+e.key-1;if(i<quiz.items[quiz.i].opts.length)answer(i);}
+    else if(quiz.answered&&(e.key==="Enter"||e.key==="ArrowRight")){e.preventDefault();nextQuestion();}
+  }else if(mode==="setup"&&e.key==="Enter"){startQuiz();}
+  else if(mode==="done"&&e.key==="Enter"){showSetup();}
+});
+renderCard();
+
+})();
+
+(function(){
+const root=document.getElementById("act-1");
+const $=id=>document.getElementById("a1-"+id);
+const SRC="ru",TGT="en",SRC_NAME="Russian",TGT_NAME="English";
+const DIR_LABEL="RU → EN";
+$("frontDir").textContent=DIR_LABEL;$("frontDir").style.color="#a96e71";$("frontDir").style.borderColor="#deb6b7";
+$("backDir").textContent="ENGLISH";$("backDir").style.color="#7b4f74";$("backDir").style.borderColor="#906088";
+$("qPrompt").textContent="Choose the correct English translation";
+
+let pool=DATA.slice(), order=pool.map((_,i)=>i), pos=0, flipped=false, mode="card", quiz=null, quizLen=20;
+function setMode(m){mode=m;["card","done","setup","quiz","result"].forEach(k=>{$(k+"Mode").hidden=(k!==m);});}
+function fit(node,txt){node.classList.toggle("long",txt.length>50);node.classList.toggle("verylong",txt.length>85);}
+function cur(){return pool[order[pos]];}
+function renderCard(){
+  const d=cur(), f=d[SRC], b=d[TGT];
+  $("frontText").textContent=f; $("backText").textContent=b;
+  fit($("frontText"),f); fit($("backText"),b);
+  themeChip($("frontSec"),d.sec); themeChip($("backSec"),d.sec);
+  $("cardNum").textContent=pos+1; $("cardTotal").textContent=order.length;
+  $("progressFill").style.width=((pos+1)/order.length*100)+"%";
+  $("card").classList.toggle("flipped",flipped);
+  $("prevBtn").disabled=(pos===0);
+  $("nextBtn").textContent=(pos===order.length-1)?"Finish ✓":"Next →";
+}
+function goNext(){if(pos<order.length-1){pos++;flipped=false;renderCard();}else{setMode("done");$("doneCount").textContent=order.length;$("progressFill").style.width="100%";}}
+function goPrev(){if(pos>0){pos--;flipped=false;renderCard();}}
+function doFlip(){flipped=!flipped;$("card").classList.toggle("flipped",flipped);}
+function doShuffle(){shuffleArr(order);pos=0;flipped=false;setMode("card");renderCard();}
+function applyFilter(){const v=$("sectionFilter").value;pool=(v==="all")?DATA.slice():DATA.filter(d=>String(d.sec)===v);order=pool.map((_,i)=>i);pos=0;flipped=false;setMode("card");renderCard();}
+function selName(){const v=$("sectionFilter").value;return v==="all"?"All six themes":v+" · "+THEMES[+v].name;}
+function showSetup(){setMode("setup");$("allLenBtn").textContent="All ("+pool.length+")";$("setupInfo").textContent="Questions come from: "+selName()+".";$("setupDir").textContent="You will see the "+SRC_NAME+" phrase and choose the "+TGT_NAME+" translation.";}
+function pickLen(n,btn){quizLen=n;root.querySelectorAll(".lenbtn").forEach(b=>b.classList.remove("active"));btn.classList.add("active");}
+function startQuiz(){
+  const src=shuffleArr(pool.slice());
+  const n=(quizLen==="all")?src.length:Math.min(quizLen,src.length);
+  quiz={items:src.slice(0,n).map(it=>{const others=shuffleArr(pool.filter(x=>x!==it)).slice(0,3);const opts=shuffleArr([it].concat(others));return{it:it,opts:opts,correct:opts.indexOf(it)};}),i:0,score:0,mistakes:[],answered:false};
+  setMode("quiz");renderQuestion();
+}
+function renderQuestion(){
+  const q=quiz.items[quiz.i];quiz.answered=false;
+  $("qNum").textContent="Question "+(quiz.i+1)+" / "+quiz.items.length;
+  $("qScore").textContent="Score: "+quiz.score;
+  $("qText").textContent=q.it[SRC];fit($("qText"),q.it[SRC]);themeChip($("qSec"),q.it.sec);
+  const box=$("options");box.innerHTML="";
+  q.opts.forEach((o,idx)=>{const b=el("button","opt");const k=el("span","key",idx+1);const s=el("span","txt",o[TGT]);b.appendChild(k);b.appendChild(s);b.addEventListener("click",()=>answer(idx));box.appendChild(b);});
+  $("feedback").textContent="";$("feedback").className="feedback";
+  $("nextQBtn").hidden=true;
+  $("progressFill").style.width=(quiz.i/quiz.items.length*100)+"%";
+}
+function answer(idx){
+  if(quiz.answered)return;quiz.answered=true;
+  const q=quiz.items[quiz.i], btns=Array.prototype.slice.call($("options").children);
+  btns.forEach((b,i)=>{b.disabled=true;if(i===q.correct)b.classList.add("correct");});
+  if(idx===q.correct){quiz.score++;showFeedback($("feedback"),"✓ Correct!",true);}
+  else{btns[idx].classList.add("wrong");quiz.mistakes.push({it:q.it,chosen:q.opts[idx][TGT]});showFeedback($("feedback"),"✗ Not quite — the correct answer is highlighted.",false);}
+  $("qScore").textContent="Score: "+quiz.score;
+  $("progressFill").style.width=((quiz.i+1)/quiz.items.length*100)+"%";
+  $("nextQBtn").hidden=false;
+  $("nextQBtn").textContent=(quiz.i===quiz.items.length-1)?"See results →":"Next question →";
+  $("nextQBtn").focus();
+}
+function nextQuestion(){quiz.i++;if(quiz.i>=quiz.items.length)showResults();else renderQuestion();}
+function showResults(){
+  setMode("result");
+  const n=quiz.items.length,pct=Math.round(quiz.score/n*100);
+  $("scorePct").textContent=pct+"%";$("scoreLine").textContent=quiz.score+" / "+n+" correct";
+  $("resultMsg").textContent=pct>=90?"Outstanding! 🏆":pct>=70?"Great job! 🎉":pct>=50?"Good effort — keep going! 💪":"Keep practising — you'll get there! 🌿";
+  const ring=$("ringFg");ring.style.strokeDashoffset=100;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ring.style.strokeDashoffset=100-pct;}));
+  const list=$("missList");list.innerHTML="";
+  if(!quiz.mistakes.length){$("missWrap").hidden=true;}
+  else{$("missWrap").hidden=false;quiz.mistakes.forEach(m=>{const d=el("div","miss");d.appendChild(el("div","q",m.it[SRC]));d.appendChild(el("div","a","→ "+m.it[TGT]));d.appendChild(el("div","w","your answer: "+m.chosen));list.appendChild(d);});}
+  $("progressFill").style.width="100%";
+}
+function backToCards(){pos=0;flipped=false;setMode("card");renderCard();}
+$("sectionFilter").addEventListener("change",applyFilter);
+$("shuffleBtn").addEventListener("click",doShuffle);
+$("quizBtn").addEventListener("click",showSetup);
+$("card").addEventListener("click",doFlip);
+$("prevBtn").addEventListener("click",goPrev);
+$("nextBtn").addEventListener("click",goNext);
+$("flipBtn").addEventListener("click",doFlip);
+$("doneQuizBtn").addEventListener("click",showSetup);
+$("doneAgainBtn").addEventListener("click",backToCards);
+$("startQuizBtn").addEventListener("click",startQuiz);
+$("setupBackBtn").addEventListener("click",backToCards);
+$("nextQBtn").addEventListener("click",nextQuestion);
+$("retryBtn").addEventListener("click",startQuiz);
+$("backBtn").addEventListener("click",backToCards);
+root.querySelectorAll(".lenbtn").forEach(b=>{b.addEventListener("click",()=>pickLen(b.dataset.len==="all"?"all":+b.dataset.len,b));});
+document.addEventListener("keydown",e=>{if(root.hidden)return;
+  const inter=e.target&&e.target.closest&&e.target.closest("button, select, a, input");
+  if((e.key===" "||e.key==="Enter")&&inter)return;
+  if(mode==="card"){
+    if(e.key==="ArrowRight"){e.preventDefault();goNext();}
+    else if(e.key==="ArrowLeft"){e.preventDefault();goPrev();}
+    else if(e.key===" "||e.key==="Enter"){e.preventDefault();doFlip();}
+  }else if(mode==="quiz"){
+    if(!quiz.answered&&["1","2","3","4"].indexOf(e.key)!==-1){const i=+e.key-1;if(i<quiz.items[quiz.i].opts.length)answer(i);}
+    else if(quiz.answered&&(e.key==="Enter"||e.key==="ArrowRight")){e.preventDefault();nextQuestion();}
+  }else if(mode==="setup"&&e.key==="Enter"){startQuiz();}
+  else if(mode==="done"&&e.key==="Enter"){showSetup();}
+});
+renderCard();
+
+})();
+
+(function(){
+const root=document.getElementById("act-2");
+const $=id=>document.getElementById("a2-"+id);
+
+let tIdx=0, placed=[], marks=[], selected=null, bankOrder=[], gapEls=[];
+function T(){return DND[tIdx];}
+function chipById(id){return T().chips.filter(c=>c.id===id)[0];}
+function loadText(i){
+  tIdx=i;placed=T().gaps.map(()=>null);marks=T().gaps.map(()=>null);selected=null;
+  bankOrder=shuffleArr(T().chips.map(c=>c.id));gapEls=[];
+  $("dndTitle").textContent=T().title;
+  root.querySelectorAll(".dndtab").forEach((b,k)=>b.classList.toggle("active",k===i));
+  buildText();renderBank();updateAllGaps();updateStatus();
+  $("dndFeedback").textContent="";$("dndFeedback").className="feedback";
+  $("progressFill").style.width="0%";
+}
+function buildText(){
+  const root=$("dndText");root.innerHTML="";
+  T().paras.forEach(parts=>{
+    const p=el("p");
+    parts.forEach(part=>{
+      if(typeof part==="string"){p.appendChild(el("span",null,part));}
+      else{
+        const i=part.g,g=el("span","gap");g.id="gap-"+i;g.tabIndex=0;g.setAttribute("role","button");
+        g.addEventListener("click",()=>gapClick(i));
+        g.addEventListener("keydown",e=>{if(e.key==="Enter"||e.key===" "){e.preventDefault();gapClick(i);}});
+        g.addEventListener("dragover",e=>{e.preventDefault();g.classList.add("over");});
+        g.addEventListener("dragleave",()=>g.classList.remove("over"));
+        g.addEventListener("drop",e=>{e.preventDefault();g.classList.remove("over");const cid=e.dataTransfer.getData("text/plain");if(chipById(cid))place(i,cid);});
+        g.addEventListener("dragstart",e=>{if(placed[i])e.dataTransfer.setData("text/plain",placed[i]);});
+        p.appendChild(g);gapEls[i]=g;
+      }
+    });
+    root.appendChild(p);
+  });
+}
+function renderBank(){
+  const bank=$("bank");bank.innerHTML="";
+  const free=bankOrder.filter(id=>placed.indexOf(id)===-1);
+  if(!free.length){bank.appendChild(el("span","bankempty","All phrases placed — press Check answers."));return;}
+  free.forEach(id=>{
+    const b=el("button","chipbtn"+(selected===id?" selected":""),chipById(id).en);
+    b.draggable=true;b.dataset.id=id;
+    b.addEventListener("click",()=>{selected=(selected===id)?null:id;renderBank();});
+    b.addEventListener("dragstart",e=>{e.dataTransfer.setData("text/plain",id);b.classList.add("dragging");});
+    b.addEventListener("dragend",()=>b.classList.remove("dragging"));
+    bank.appendChild(b);
+  });
+}
+function updateGap(i){
+  const g=gapEls[i];g.classList.remove("good","bad","over");
+  if(placed[i]){g.textContent=chipById(placed[i]).en;g.classList.add("filled");g.draggable=true;g.title="Tap to send back to the box";}
+  else{g.textContent=T().gaps[i].ru;g.classList.remove("filled");g.draggable=false;g.title="Drop or tap a phrase here";}
+  if(marks[i])g.classList.add(marks[i]);
+}
+function updateAllGaps(){T().gaps.forEach((_,i)=>updateGap(i));}
+function updateStatus(){
+  const n=placed.filter(Boolean).length;
+  $("dndStatus").textContent=n+" / "+T().gaps.length+" placed";
+  $("progressFill").style.width=(n/T().gaps.length*100)+"%";
+}
+function clearFb(){$("dndFeedback").textContent="";$("dndFeedback").className="feedback";}
+function place(i,cid){placed=placed.map(p=>p===cid?null:p);placed[i]=cid;marks=marks.map(()=>null);selected=null;renderBank();updateAllGaps();updateStatus();clearFb();}
+function gapClick(i){
+  if(selected){place(i,selected);}
+  else if(placed[i]){placed[i]=null;marks[i]=null;renderBank();updateGap(i);updateStatus();clearFb();}
+}
+function checkDnd(){
+  let correct=0;
+  T().gaps.forEach((g,i)=>{
+    if(placed[i]&&g.accept.indexOf(placed[i])!==-1){marks[i]="good";correct++;}
+    else if(placed[i]){marks[i]="bad";}else{marks[i]=null;}
+  });
+  updateAllGaps();
+  if(correct===T().gaps.length)showFeedback($("dndFeedback"),"🎉 Perfect! All "+correct+" phrases are in the right place.",true);
+  else showFeedback($("dndFeedback"),correct+" / "+T().gaps.length+" correct — red gaps need another try; empty gaps still wait for a phrase.",false);
+}
+function resetDnd(){loadText(tIdx);}
+$("checkBtn").addEventListener("click",checkDnd);
+$("resetBtn").addEventListener("click",resetDnd);
+root.querySelectorAll(".dndtab").forEach((b,k)=>b.addEventListener("click",()=>loadText(k)));
+loadText(0);
+
+})();
+
+(function(){
+const root=document.getElementById("act-3");
+const $=id=>document.getElementById("a3-"+id);
+
+const BUCKETS=["pos","mixed","neg"];
+let where={}, marked={}, sel=null, poolOrder=[];
+function itemById(id){return TONE.filter(t=>t.id===id)[0];}
+function loadSort(){
+  where={};marked={};sel=null;poolOrder=shuffleArr(TONE.map(t=>t.id));
+  BUCKETS.forEach(b=>{$("bucket-"+b).innerHTML="";});
+  renderPool();updateSortStatus();$("sortFeedback").textContent="";$("sortFeedback").className="feedback";
+  $("progressFill").style.width="0%";
+}
+function renderPool(){
+  const p=$("pool");p.innerHTML="";
+  const free=poolOrder.filter(id=>!where[id]);
+  if(!free.length){p.appendChild(el("span","bankempty","All phrases sorted — press Check answers."));return;}
+  free.forEach(id=>{
+    const b=el("button","chipbtn"+(sel===id?" selected":""),itemById(id).en);
+    b.draggable=true;
+    b.addEventListener("click",()=>{sel=(sel===id)?null:id;renderPool();});
+    b.addEventListener("dragstart",e=>{e.dataTransfer.setData("text/plain",id);b.classList.add("dragging");});
+    b.addEventListener("dragend",()=>b.classList.remove("dragging"));
+    p.appendChild(b);
+  });
+}
+function renderBuckets(){
+  BUCKETS.forEach(bk=>{
+    const box=$("bucket-"+bk);box.innerHTML="";
+    TONE.forEach(t=>{
+      if(where[t.id]!==bk)return;
+      const b=el("button","chipbtn"+(marked[t.id]?" "+marked[t.id]:""),t.en);
+      b.title="Tap to send back";
+      b.addEventListener("click",()=>{delete where[t.id];delete marked[t.id];renderPool();renderBuckets();updateSortStatus();});
+      box.appendChild(b);
+    });
+  });
+}
+function put(id,bk){where[id]=bk;marked={};sel=null;renderPool();renderBuckets();updateSortStatus();$("sortFeedback").textContent="";$("sortFeedback").className="feedback";}
+function updateSortStatus(){
+  const n=Object.keys(where).length;
+  $("sortStatus").textContent=n+" / "+TONE.length+" sorted";
+  $("progressFill").style.width=(n/TONE.length*100)+"%";
+}
+function checkSort(){
+  let correct=0;marked={};
+  TONE.forEach(t=>{if(where[t.id]){if(where[t.id]===t.tone){marked[t.id]="good";correct++;}else{marked[t.id]="bad";}}});
+  renderBuckets();
+  if(correct===TONE.length)showFeedback($("sortFeedback"),"🎉 Perfect! You sorted all "+TONE.length+" reactions correctly.",true);
+  else showFeedback($("sortFeedback"),correct+" / "+TONE.length+" correct — red phrases are in the wrong bucket. Tap one to send it back.",false);
+}
+BUCKETS.forEach(bk=>{
+  const z=$("zone-"+bk);
+  z.addEventListener("dragover",e=>{e.preventDefault();z.classList.add("over");});
+  z.addEventListener("dragleave",()=>z.classList.remove("over"));
+  z.addEventListener("drop",e=>{e.preventDefault();z.classList.remove("over");const id=e.dataTransfer.getData("text/plain");if(itemById(id))put(id,bk);});
+  z.addEventListener("click",()=>{if(sel)put(sel,bk);});
+});
+$("sortCheckBtn").addEventListener("click",checkSort);
+$("sortResetBtn").addEventListener("click",loadSort);
+loadSort();
+
+})();
+
+(function(){
+const root=document.getElementById("act-4");
+const $=id=>document.getElementById("a4-"+id);
+
+let tOrder=shuffleArr(TYPE.map((_,i)=>i)), ti=0, tscore=0, tries=0, solved=false, twrong=[];
+function norm(s){return s.toLowerCase().replace(/[’‘]/g,"'").replace(/[–—]/g,"-").replace(/[.,!?;:"()]/g," ").replace(/\s+/g," ").trim();}
+function q(){return TYPE[tOrder[ti]];}
+function renderType(){
+  const s=q();tries=0;solved=false;
+  $("typeNum").textContent="Sentence "+(ti+1)+" / "+tOrder.length;
+  $("typeScore").textContent="Score: "+tscore;
+  themeChip($("typeSec"),s.sec);
+  $("sentBefore").textContent=s.before;
+  $("sentAfter").textContent=s.after;
+  const b=$("blank");b.textContent="("+s.answers[0].split(" ").length+" words)";b.className="blank";
+  $("answerInput").value="";$("answerInput").className="";$("answerInput").disabled=false;$("answerInput").focus();
+  $("hintLine").textContent="";
+  $("typeFeedback").textContent="";$("typeFeedback").className="feedback";
+  $("typeNextBtn").hidden=true;$("revealBtn").hidden=false;$("hintBtn").hidden=false;$("checkTypeBtn").hidden=false;
+  $("progressFill").style.width=(ti/tOrder.length*100)+"%";
+}
+function checkType(){
+  if(solved)return;
+  const s=q(),val=norm($("answerInput").value);
+  if(!val){showFeedback($("typeFeedback"),"Type your answer first.",false);return;}
+  const ok=s.answers.some(a=>norm(a)===val);
+  if(ok){
+    solved=true;tscore++;
+    $("blank").textContent=s.answers[0];$("blank").className="blank ok";
+    $("answerInput").className="ok";$("answerInput").disabled=true;
+    showFeedback($("typeFeedback"),"✓ Correct!  "+s.ru,true);
+    $("typeNextBtn").hidden=false;$("revealBtn").hidden=true;$("hintBtn").hidden=true;$("checkTypeBtn").hidden=true;
+    $("typeNextBtn").textContent=(ti===tOrder.length-1)?"See results →":"Next sentence →";
+    $("typeScore").textContent="Score: "+tscore;
+    $("progressFill").style.width=((ti+1)/tOrder.length*100)+"%";
+    $("typeNextBtn").focus();
+  }else{
+    tries++;
+    $("answerInput").className="no";$("blank").className="blank no";
+    if(tries>=2){
+      $("hintLine").innerHTML="Answer starts with: <b>"+s.answers[0].slice(0,Math.ceil(s.answers[0].length/3))+"…</b>";
+      showFeedback($("typeFeedback"),"✗ Not yet — check the hint, or press Show answer.",false);
+    }else{showFeedback($("typeFeedback"),"✗ Not quite — try again (spelling and word order matter).",false);}
+  }
+}
+function hintType(){
+  const s=q();
+  $("hintLine").innerHTML="Russian: <b>"+s.ru+"</b> · "+s.answers[0].split(" ").length+" words, starts with “"+s.answers[0][0]+"”";
+}
+function revealType(){
+  if(solved)return;
+  const s=q();solved=true;
+  twrong.push({s:s,chosen:$("answerInput").value||"—"});
+  $("blank").textContent=s.answers[0];$("blank").className="blank ok";
+  $("answerInput").value=s.answers[0];$("answerInput").disabled=true;$("answerInput").className="";
+  showFeedback($("typeFeedback"),"Answer shown — read it aloud once, then move on.",false);
+  $("typeNextBtn").hidden=false;$("revealBtn").hidden=true;$("hintBtn").hidden=true;$("checkTypeBtn").hidden=true;
+  $("typeNextBtn").textContent=(ti===tOrder.length-1)?"See results →":"Next sentence →";
+  $("progressFill").style.width=((ti+1)/tOrder.length*100)+"%";
+  $("typeNextBtn").focus();
+}
+function nextType(){ti++;if(ti>=tOrder.length)showTypeResults();else renderType();}
+function showTypeResults(){
+  $("typeMode").hidden=true;$("typeResultMode").hidden=false;
+  const n=tOrder.length,pct=Math.round(tscore/n*100);
+  $("typePct").textContent=pct+"%";$("typeScoreLine").textContent=tscore+" / "+n+" correct";
+  $("typeResultMsg").textContent=pct>=90?"Outstanding! 🏆":pct>=70?"Great job! 🎉":pct>=50?"Good effort — keep going! 💪":"Keep practising — you'll get there! 🌿";
+  const ring=$("typeRingFg");ring.style.strokeDashoffset=100;
+  requestAnimationFrame(()=>requestAnimationFrame(()=>{ring.style.strokeDashoffset=100-pct;}));
+  const list=$("typeMissList");list.innerHTML="";
+  if(!twrong.length){$("typeMissWrap").hidden=true;}
+  else{$("typeMissWrap").hidden=false;twrong.forEach(m=>{const d=el("div","miss");d.appendChild(el("div","q",m.s.before+" ___ "+m.s.after));d.appendChild(el("div","a","→ "+m.s.answers[0]));d.appendChild(el("div","w","your answer: "+m.chosen));list.appendChild(d);});}
+  $("progressFill").style.width="100%";
+}
+function restartType(){tOrder=shuffleArr(TYPE.map((_,i)=>i));ti=0;tscore=0;twrong=[];$("typeResultMode").hidden=true;$("typeMode").hidden=false;renderType();}
+$("checkTypeBtn").addEventListener("click",checkType);
+$("hintBtn").addEventListener("click",hintType);
+$("revealBtn").addEventListener("click",revealType);
+$("typeNextBtn").addEventListener("click",nextType);
+$("typeRetryBtn").addEventListener("click",restartType);
+$("answerInput").addEventListener("keydown",e=>{if(e.key==="Enter"){e.preventDefault();if(solved)nextType();else checkType();}});
+renderType();
+
+})();
+
+const ACTS=[0,1,2,3,4];
+const navBtns=ACTS.map(k=>document.getElementById("nav-"+k));
+function showAct(i){
+  ACTS.forEach(k=>{
+    document.getElementById("act-"+k).hidden=(k!==i);
+    navBtns[k].classList.toggle("active",k===i);
+    navBtns[k].setAttribute("aria-selected",k===i?"true":"false");
+  });
+  if(i===4){const inp=document.getElementById("a4-answerInput");if(inp&&!inp.disabled)inp.focus();}
+  if(typeof window!=="undefined"&&window.scrollTo)window.scrollTo(0,0);
+}
+navBtns.forEach((b,k)=>b.addEventListener("click",()=>showAct(k)));
+showAct(0);
+
+</script>
+<script>(function(){function c(){var b=a.contentDocument||(a.contentWindow&&a.contentWindow.document);if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'a6315dc35ef5e957',t:'MTc5NjEyMDQ5OQ=='};var l=window.parent.location,o;try{o=new URL(l.origin).origin}catch(e){try{o=new URL(new URL(l.href).origin).origin}catch(e){o=''}}var u='/cdn-cgi/challenge-platform/scripts/jsd/main.js?ray=a6315dc35ef5e957',a=document.createElement('script');a.src=o?new URL(u,o).href:u;document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script><script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon='{"version":"2024.11.0","token":"1954b47c125f43f8b4338b3c4f804e4f","spa":2}' crossorigin="anonymous"></script>
+</body>
+</html>
